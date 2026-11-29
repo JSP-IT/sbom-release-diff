@@ -1,5 +1,8 @@
 # sbom-release-diff
 
+[![CI](https://github.com/JSP-IT/sbom-release-diff/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/sbom-release-diff/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 Compare the CycloneDX JSON SBOMs of two releases and see which components
 were added, removed, changed version or changed their declared licenses.
 
