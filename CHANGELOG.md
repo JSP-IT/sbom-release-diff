@@ -4,6 +4,19 @@ All notable changes are listed here. The project follows
 [Semantic Versioning](https://semver.org/). The JSON report has its own
 version (`report_version`); see the README.
 
+## [Unreleased]
+
+### Added
+
+- Dependabot configuration: weekly updates for Cargo dependencies and GitHub
+  Actions.
+
+### Security
+
+- Updated `serde_json` to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659) and `serde`, `serde_core` and `serde_derive` from the
+  yanked 1.0.229 to 1.0.230.
+
 ## [0.1.0] - 2026-11-27
 
 First release.
@@ -33,4 +46,5 @@ First release.
   values confined to code spans, purl credentials and location qualifiers
   never printed.
 
+[Unreleased]: https://github.com/JSP-IT/sbom-release-diff/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/JSP-IT/sbom-release-diff/releases/tag/v0.1.0
