@@ -57,7 +57,7 @@ sha256sum --check --ignore-missing checksums.txt
 Or build from source (Rust 1.85 or later):
 
 ```sh
-cargo install --locked --git https://github.com/JSP-IT/sbom-release-diff --tag v0.1.0
+cargo install --locked --git https://github.com/JSP-IT/sbom-release-diff --tag v0.1.1
 ```
 
 Builds are provided for Linux (static musl), macOS and Windows, on x86_64 and

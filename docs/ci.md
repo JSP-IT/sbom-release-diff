@@ -33,9 +33,9 @@ jobs:
     permissions:
       contents: read
     env:
-      SBOM_DIFF_VERSION: v0.1.0
+      SBOM_DIFF_VERSION: v0.1.1
       # Copy this value from checksums.txt of the release you pin.
-      SBOM_DIFF_SHA256: <sha256 of sbom-release-diff_v0.1.0_x86_64-unknown-linux-musl.tar.gz>
+      SBOM_DIFF_SHA256: <sha256 of sbom-release-diff_v0.1.1_x86_64-unknown-linux-musl.tar.gz>
     steps:
       - uses: actions/checkout@v7
         with:
@@ -71,7 +71,7 @@ render: every SBOM value is inside a code span, and pipes are escaped.
 sbom-diff:
   image: alpine:3
   variables:
-    SBOM_DIFF_VERSION: v0.1.0
+    SBOM_DIFF_VERSION: v0.1.1
     SBOM_DIFF_SHA256: "<sha256 from checksums.txt>"
   script:
     - apk add --no-cache curl
