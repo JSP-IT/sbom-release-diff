@@ -6,6 +6,8 @@ version (`report_version`); see the README.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
 ### Added
 
 - Dependabot configuration: weekly updates for Cargo dependencies and GitHub
@@ -46,5 +48,6 @@ First release.
   values confined to code spans, purl credentials and location qualifiers
   never printed.
 
-[Unreleased]: https://github.com/JSP-IT/sbom-release-diff/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/JSP-IT/sbom-release-diff/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/JSP-IT/sbom-release-diff/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/JSP-IT/sbom-release-diff/releases/tag/v0.1.0
