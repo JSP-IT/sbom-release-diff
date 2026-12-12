@@ -31,7 +31,7 @@ The subject (`metadata.component`) goes from `acme-storefront 1.0.0` to
 
 ```console
 $ sbom-release-diff examples/release-1.0.0.cdx.json examples/release-1.1.0.cdx.json
-sbom-release-diff 0.1.0 - report v1
+sbom-release-diff 0.1.1 - report v1
 Old: release-1.0.0.cdx.json (CycloneDX 1.5, 9 components, subject: acme-storefront 1.0.0)
 New: release-1.1.0.cdx.json (CycloneDX 1.6, 9 components, subject: acme-storefront 1.1.0)
 
@@ -138,7 +138,7 @@ correct the SBOM generator so that it emits a purl again.
 
 **Policy:** passed (no --fail-on policy set)
 
-_sbom-release-diff 0.1.0, report v1. Declared licenses are compared as written; this is not a license compatibility assessment._
+_sbom-release-diff 0.1.1, report v1. Declared licenses are compared as written; this is not a license compatibility assessment._
 ````
 
 ## JSON output
