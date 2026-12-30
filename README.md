@@ -3,6 +3,8 @@
 [![CI](https://github.com/JSP-IT/sbom-release-diff/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JSP-IT/sbom-release-diff/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff)](https://github.com/JSP-IT/sbom-release-diff/releases)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+![Rust](https://img.shields.io/badge/Rust-1.85%2B-b7410e)
+![CycloneDX](https://img.shields.io/badge/CycloneDX-JSON-4b8f29)
 
 Compare the CycloneDX JSON SBOMs of two releases and see which components
 were added, removed, changed version or changed their declared licenses.
